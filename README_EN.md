@@ -1,69 +1,40 @@
 # 🌐 Working Telegram VPN Bots in 2026: Russia Censorship Bypass Catalog
 
-[![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@vpnhab_bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vpnhab_bot?start=github_en)
-[![Verified Bots](https://img.shields.io/badge/Verified-316_bots-brightgreen?style=for-the-badge)](https://t.me/vpnhab_bot?start=github_en)
-[![Updated](https://img.shields.io/badge/Updated-December_2026-blue?style=for-the-badge)](https://t.me/vpnhab_bot?start=github_en)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Open VPN Hub on Telegram](catalog.svg)](https://t.me/vpnhab_bot?start=github_en)
 
-[Русская версия (Russian Version)](README.md) | [Launch Telegram Bot](https://t.me/vpnhab_bot?start=github_en)
+**[Find a VPN on Telegram ↗](https://t.me/vpnhab_bot?start=github_en)** · [Full catalog](README.md#catalog) · [Free trials](README.md#trial) · [Русская версия](README.md)
 
----
-
-> ⚡️ **Interactive Bot & Live Ratings:** use our Telegram bot **[@vpnhab_bot](https://t.me/vpnhab_bot?start=github_en)**.  
-> Quick automated filtering (YouTube 4K, Discord, gaming, free trials), community-driven reliability rating, and 1-click connect configs.
-
----
-
-## 📌 Overview
-
-This repository provides an up-to-date catalog of **316+ verified Telegram VPN bots** operating with advanced anti-censorship protocols (**VLESS Reality**, **Shadowsocks 2022**, **TUIC**, **Hysteria 2**) capable of bypassing strict Deep Packet Inspection (DPI) blocks in Russia and other restricted network environments.
-
----
+<!-- catalog:start -->
 
 ## 🏆 Top 12 VPN bots
 
-These positions were pinned in [@vpnhab_bot](https://t.me/vpnhab_bot?start=github_en) on December 19, 2026. Open a service in Telegram to see prices and trial terms.
+**313 services** · Updated 19.12.2026 · Pinned order in VPN Hub. Some links are affiliate links.
 
-| # | Service | Protocols | Telegram |
-| :-: | :--- | :--- | :--- |
-| 1 | **Alius VPN (@aliusvpn_bot)** | Shadowsocks 2022, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_30) |
-| 2 | **DureVPN (@DureVpnBot)** | VLESS Reality, Shadowsocks | [View](https://t.me/vpnhab_bot?start=vpn_104) |
-| 3 | **@vpnsave** | V2Ray, VLESS, Reality | [View](https://t.me/vpnhab_bot?start=vpn_296) |
-| 4 | **ODA VPN (@oda_vpn_bot)** | VLESS Reality, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_646) |
-| 5 | **Aloe VPN (@aloe_vpn_bot)** | VLESS Reality | [View](https://t.me/vpnhab_bot?start=vpn_327) |
-| 6 | **ALL VPN (@allvpn)** | VLESS Reality, Shadowsocks, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_645) |
-| 7 | **HitVPN (@hitvpnbot)** | VLESS Reality, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_317) |
-| 8 | **@ogionebot** | VLESS, TUIC, Hysteria 2 | [View](https://t.me/vpnhab_bot?start=vpn_200) |
-| 9 | **@vpn_telegrambot** | Shadowsocks 2022, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_282) |
-| 10 | **BlancVPN (@FCK_RKN_bot)** | VLESS Reality, Outline, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_329) |
-| 11 | **Paper VPN (@paper_vpn_bot)** | VLESS Reality, Shadowsocks | [View](https://t.me/vpnhab_bot?start=vpn_634) |
-| 12 | **Red Shield VPN (@redshieldvpn)** | VLESS Reality, Shadowsocks 2022 | [View](https://t.me/vpnhab_bot?start=vpn_330) |
+| # | Service | Price | Trial or bonus |
+| :--: | :-- | :-- | :-- |
+| 🥇 | [Alius VPN](https://t.me/aliusvpn_bot?start=par_0v833mxd01d6614) | from 210 ₽/mo | 3 days |
+| 🥈 | [DureVPN](https://telegram.me/DureVpnBot?start=uRH6ZaeRf) | from 288 ₽/mo | 3+ days with purchase |
+| 🥉 | [VPNsave](https://t.me/vpnsave?start=bfda1a04bdf3) | from 240 ₽/mo | — |
+| 4 | [ODA VPN](https://t.me/oda_vpn_bot?start=ref_244283954_2) | — | — |
+| 5 | [Aloe VPN](https://t.me/aloe_vpn_bot?start=ref_244283954) | from 120 ₽/mo | 3 days |
+| 6 | [ALL VPN](https://t.me/allvpn?start=refzYr3zLn5) | — | 7 days via link |
+| 7 | [HitVPN](https://telegram.me/hitvpnbot?start=116009393250195) | from 120 ₽/mo | 1 day |
+| 8 | [@ogionebot](https://t.me/ogionebot?start=ref_299768) | from 120 ₽/mo | 24 hours |
+| 9 | [@vpn_telegrambot](https://t.me/VPN_TelegramBot?start=nurrga) | from 190 ₽/mo | — |
+| 10 | [BlancVPN](https://t.me/vpnhab_bot?start=vpn_329) | from 190 ₽/mo | 3 days |
+| 11 | [Paper VPN](https://t.me/vpnhab_bot?start=vpn_634) | from 199 ₽/mo | Trial available |
+| 12 | [Red Shield VPN](https://t.me/vpnhab_bot?start=vpn_330) | from 240 ₽/mo | 3 days |
 
-👉 *Launch [@vpnhab_bot](https://t.me/vpnhab_bot?start=github_en) to explore all 316 bots with filters and free trial options.*
+Select a service name to open Telegram. A dash means no price or trial is listed. [Browse the full catalog](README.md#catalog).
 
----
+<!-- catalog:end -->
 
 ## 📱 Quick Setup (iOS, Android, PC)
 
-### Step 1: Install a Client App
+1. Open a service in Telegram and check the trial, price and renewal terms. If you see a VPN Hub card, follow its link to the provider.
+2. Get the configuration from the provider. Choose a compatible client such as [Streisand for iOS](https://apps.apple.com/app/streisand/id6450534064), [v2rayNG for Android](https://github.com/2dust/v2rayNG/releases) or [v2rayN for desktop](https://github.com/2dust/v2rayN/releases).
+3. Import the configuration, connect and test your usual apps on Wi-Fi and mobile data.
 
-- **iOS (iPhone, iPad):** Happ, Streisand, V2Box, Shadowrocket, FoXray
-- **Android:** v2rayNG, Happ, NekoBox, Clash Meta
-- **Windows:** v2rayN, Nekoray, Husi, Happ
-- **macOS:** V2Box, Streisand, Happ, FoXray
+VPN Hub may earn a commission on subscriptions purchased through affiliate links.
 
-### Step 2: Retrieve Key from Bot
-
-1. Open any bot from the catalog or through **[@vpnhab_bot](https://t.me/vpnhab_bot?start=github_en)**.
-2. Click "Connect" or "Free Trial" to receive your configuration key (`vless://`, `ss://`, `vmess://`).
-
-### Step 3: Import & Connect
-
-1. Copy the key and open your client app.
-2. Import configuration from clipboard and tap **Connect**.
-
----
-
-## 📄 License
-
-This open-source catalog is distributed under the [MIT License](LICENSE).
+[Open VPN Hub](https://t.me/vpnhab_bot?start=github_en) · [Contribute](CONTRIBUTING.md) · [MIT License](LICENSE)

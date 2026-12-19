@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="192" viewBox="0 0 1200 192">
+<defs>
+ <linearGradient id="sky"><stop stop-color="#081c3b"/><stop offset=".48" stop-color="#103e76"/><stop offset="1" stop-color="#27aeeb"/></linearGradient>
+ <clipPath id="frame"><rect width="1200" height="192" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="192" fill="url(#sky)"/>
+ <circle cx="1000" cy="155" r="141" fill="#9eeeff" opacity=".34"/>
+ <path fill="#6ec9ef" d="M470 192L660 93 710 118 816 52 980 142 1121 64 1200 105V192Z"/>
+ <path fill="#cef5ff" d="M748 94L816 52 886 91 831 77 817 85 805 71Z M1050 104L1121 64 1170 90 1124 80 1106 92 1108 83Z"/>
+ <path fill="#2379bc" d="M430 192L695 113 757 140 859 97 968 145 1050 115 1090 129 1200 78V192Z"/>
+ <path fill="#0b427d" d="M480 192L668 146 773 173 897 134 1006 161 1200 103V192Z"/>
+ <path fill="#082954" d="M747 192L867 162 937 178 1018 157 1053 162 1200 132V192Z"/>
+ <path d="M493 135C710 -51 727 114 613 100S769 -10 928 94" stroke="#adf1ff" stroke-width="3" stroke-dasharray="7 9" fill="none"/>
+ <path fill="#fff" d="M867 75L1040 22 978 152 942 104Z"/>
+ <path fill="#85cdf6" d="M942 104L1016 40 926 96 918 137Z"/>
+ <path fill="#387ab7" d="M918 137L942 104 953 118Z"/>
+ <g font-family="DejaVu Sans,Arial,sans-serif">
+ <text x="44" y="85" fill="white" font-weight="bold" font-size="58">VPN Hub</text>
+ <text x="46" y="142" fill="#a2e8ff" font-size="35">@vpnhab_bot</text>
+ <circle cx="407" cy="94" r="34" fill="white"/>
+ <path d="M391 94H421M409 81L422 94 409 107" stroke="#133d75" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="5"/>
+ </g>
+</g></svg>
