@@ -2,7 +2,7 @@
 
 [![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@vpnhab_bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vpnhab_bot?start=github_en)
 [![Verified Bots](https://img.shields.io/badge/Verified-316_bots-brightgreen?style=for-the-badge)](https://t.me/vpnhab_bot?start=github_en)
-[![Updated](https://img.shields.io/badge/Updated-November_2026-blue?style=for-the-badge)](https://t.me/vpnhab_bot?start=github_en)
+[![Updated](https://img.shields.io/badge/Updated-December_2026-blue?style=for-the-badge)](https://t.me/vpnhab_bot?start=github_en)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 [Русская версия (Russian Version)](README.md) | [Launch Telegram Bot](https://t.me/vpnhab_bot?start=github_en)
@@ -20,15 +20,24 @@ This repository provides an up-to-date catalog of **316+ verified Telegram VPN b
 
 ---
 
-## 🏆 TOP-5 Verified VPN Bots
+## 🏆 Top 12 VPN bots
 
-| # | Service | Key Feature | Protocols | Trial | Price | Link |
-| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | **⚡️ RedCat VPN** | Ultra-fast VLESS Reality service with instant setup | `VLESS, Reality, Trojan` | 🎁 3 days free | from 120 ₽/mo | [Connect](https://t.me/example_redcat_bot?start=hub) |
-| 2 | **🛡 IronShield VPN** | Maximum privacy and Swiss infrastructure | `ShadowSocks 2022, WireGuard` | None | from 210 ₽/mo | [Connect](https://t.me/example_ironshield_bot?start=hub) |
-| 3 | **🚀 HyperSpeed 4K** | Optimized for YouTube 4K 60fps and Discord | `VLESS Reality, TUIC, Hysteria 2` | 🎁 24h test | from 150 ₽/mo | [Connect](https://t.me/example_hyperspeed_bot?start=hub) |
-| 4 | **🪐 CyberGhost Bot** | Traffic obfuscation mimicking HTTPS browsing | `VLESS Reality, VMess, gRPC` | 🎁 7 days free | from 170 ₽/mo | [Connect](https://t.me/example_cyberghost_bot?start=hub) |
-| 5 | **🦊 FoxNet Reality** | Clean UI with 1-click config imports | `VLESS Reality, Shadowsocks` | 🎁 3 days free | from 110 ₽/mo | [Connect](https://t.me/example_foxnet_bot?start=hub) |
+These positions were pinned in [@vpnhab_bot](https://t.me/vpnhab_bot?start=github_en) on December 19, 2026. Open a service in Telegram to see prices and trial terms.
+
+| # | Service | Protocols | Telegram |
+| :-: | :--- | :--- | :--- |
+| 1 | **Alius VPN (@aliusvpn_bot)** | Shadowsocks 2022, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_30) |
+| 2 | **DureVPN (@DureVpnBot)** | VLESS Reality, Shadowsocks | [View](https://t.me/vpnhab_bot?start=vpn_104) |
+| 3 | **@vpnsave** | V2Ray, VLESS, Reality | [View](https://t.me/vpnhab_bot?start=vpn_296) |
+| 4 | **ODA VPN (@oda_vpn_bot)** | VLESS Reality, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_646) |
+| 5 | **Aloe VPN (@aloe_vpn_bot)** | VLESS Reality | [View](https://t.me/vpnhab_bot?start=vpn_327) |
+| 6 | **ALL VPN (@allvpn)** | VLESS Reality, Shadowsocks, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_645) |
+| 7 | **HitVPN (@hitvpnbot)** | VLESS Reality, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_317) |
+| 8 | **@ogionebot** | VLESS, TUIC, Hysteria 2 | [View](https://t.me/vpnhab_bot?start=vpn_200) |
+| 9 | **@vpn_telegrambot** | Shadowsocks 2022, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_282) |
+| 10 | **BlancVPN (@FCK_RKN_bot)** | VLESS Reality, Outline, WireGuard | [View](https://t.me/vpnhab_bot?start=vpn_329) |
+| 11 | **Paper VPN (@paper_vpn_bot)** | VLESS Reality, Shadowsocks | [View](https://t.me/vpnhab_bot?start=vpn_634) |
+| 12 | **Red Shield VPN (@redshieldvpn)** | VLESS Reality, Shadowsocks 2022 | [View](https://t.me/vpnhab_bot?start=vpn_330) |
 
 👉 *Launch [@vpnhab_bot](https://t.me/vpnhab_bot?start=github_en) to explore all 316 bots with filters and free trial options.*
 

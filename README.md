@@ -2,7 +2,7 @@
 
 [![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@vpnhab_bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vpnhab_bot?start=github) 
 [![Verified Bots](https://img.shields.io/badge/Проверено-308_ботов-brightgreen?style=for-the-badge)](https://t.me/vpnhab_bot?start=github) 
-[![Updated](https://img.shields.io/badge/Обновлено-Ноябрь_2026-blue?style=for-the-badge)](https://t.me/vpnhab_bot?start=github) 
+[![Updated](https://img.shields.io/badge/Обновлено-Декабрь_2026-blue?style=for-the-badge)](https://t.me/vpnhab_bot?start=github)
 [![Protocols](https://img.shields.io/badge/Протоколы-VLESS_Reality_|_Shadowsocks-orange?style=for-the-badge)](https://t.me/vpnhab_bot?start=github) 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
@@ -17,7 +17,7 @@
 
 ## 📌 Навигация по каталогу
 
-- [🏆 ТОП-5 Проверенных VPN-ботов](#-топ-5-проверенных-vpn-ботов-выбор-редакции)
+- [🏆 Топ-12 VPN-ботов](#-топ-12-vpn-ботов)
 - [🚀 Лучшие VPN для YouTube 4K и Discord](#-лучшие-vpn-для-youtube-4k-и-discord)
 - [🎁 VPN-боты с бесплатным пробным периодом](#-vpn-боты-с-бесплатным-тестом)
 - [📂 Полный алфавитный каталог (308 ботов)](#-полный-каталог-308-проверенных-ботов)
@@ -28,17 +28,24 @@
 
 ---
 
-## 🏆 ТОП-5 Проверенных VPN-ботов (Выбор редакции)
+## 🏆 Топ-12 VPN-ботов
 
-Сервисы с наивысшей стабильностью, защитой от блокировок ТСПУ/РКН и проверенной живой аудиторией в Telegram:
+Порядок закреплённых сервисов в [@vpnhab_bot](https://t.me/vpnhab_bot?start=github) на 19 декабря 2026 года. Цены и условия пробного периода смотрите в карточке сервиса.
 
-| # | Сервис | Особенности | Протоколы | Тестовый период | Стоимость | Подключение |
-| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | **⚡️ HitVPN (@hitvpnbot)** | Самый массовый и популярный VPN-бот в РФ (1.5 млн+ польз.). VLESS Reality, мгновенная настройка в Happ/v2rayNG и гигабитная скорость для YouTube 4K. | VLESS Reality, WireGuard | 🎁 1 день бесплатно | от 120 ₽/мес | [Подключить](https://t.me/hitvpnbot) |
-| 2 | **🛡 Батя Онлайн (@MyBatyaOnline_bot)** | Один из крупнейших ботов в Рунете (250k+ польз.). Надежный обход ТСПУ/РКН, высокая скорость для 4K YouTube и Discord, удобная настройка в 1 клик. | VLESS Reality, Shadowsocks | 🎁 Бесплатный тест | от 99 ₽/мес | [Подключить](https://t.me/MyBatyaOnline_bot) |
-| 3 | **🌱 Aloe VPN (@aloe_vpn_bot)** | Быстрый и проверенный VPN-бот (43k+ польз.) с серверами в Нидерландах, Германии и Финляндии. Низкий пинг в играх и стабильный Discord без заиканий. | VLESS Reality | 🎁 3 дня бесплатно | от 120 ₽/мес | [Подключить](https://t.me/aloe_vpn_bot) |
-| 4 | **🐱 Cats VPN (@catsvpn_robot)** | Популярный народный бот (35k+ польз.) со стабильной скоростью в сетях МТС, Мегафон, Билайн и Т-Мобайл. Подключение за 30 секунд без сложных настроек. | VLESS Reality, Shadowsocks 2022 | 🎁 24 часа тест | от 99 ₽/мес | [Подключить](https://t.me/CatsVPN_robot) |
-| 5 | **⚪️ BlancVPN (@FCK_RKN_bot)** | Официальный бот легендарного BlancVPN (23k+ польз.). Серверы в 30+ странах, чистые IP-адреса без капчи Google, идеален для Gemini, ChatGPT и стриминга. | VLESS Reality, Outline | 🎁 3 дня бесплатно | от 190 ₽/мес | [Подключить](https://t.me/FCK_RKN_bot) |
+| № | Сервис | Протоколы | Telegram |
+| :-: | :--- | :--- | :--- |
+| 1 | **Alius VPN (@aliusvpn_bot)** | Shadowsocks 2022, WireGuard | [Открыть](https://t.me/vpnhab_bot?start=vpn_30) |
+| 2 | **DureVPN (@DureVpnBot)** | VLESS Reality, Shadowsocks | [Открыть](https://t.me/vpnhab_bot?start=vpn_104) |
+| 3 | **@vpnsave** | V2Ray, VLESS, Reality | [Открыть](https://t.me/vpnhab_bot?start=vpn_296) |
+| 4 | **ODA VPN (@oda_vpn_bot)** | VLESS Reality, WireGuard | [Открыть](https://t.me/vpnhab_bot?start=vpn_646) |
+| 5 | **Aloe VPN (@aloe_vpn_bot)** | VLESS Reality | [Открыть](https://t.me/vpnhab_bot?start=vpn_327) |
+| 6 | **ALL VPN (@allvpn)** | VLESS Reality, Shadowsocks, WireGuard | [Открыть](https://t.me/vpnhab_bot?start=vpn_645) |
+| 7 | **HitVPN (@hitvpnbot)** | VLESS Reality, WireGuard | [Открыть](https://t.me/vpnhab_bot?start=vpn_317) |
+| 8 | **@ogionebot** | VLESS, TUIC, Hysteria 2 | [Открыть](https://t.me/vpnhab_bot?start=vpn_200) |
+| 9 | **@vpn_telegrambot** | Shadowsocks 2022, WireGuard | [Открыть](https://t.me/vpnhab_bot?start=vpn_282) |
+| 10 | **BlancVPN (@FCK_RKN_bot)** | VLESS Reality, Outline, WireGuard | [Открыть](https://t.me/vpnhab_bot?start=vpn_329) |
+| 11 | **Paper VPN (@paper_vpn_bot)** | VLESS Reality, Shadowsocks | [Открыть](https://t.me/vpnhab_bot?start=vpn_634) |
+| 12 | **Red Shield VPN (@redshieldvpn)** | VLESS Reality, Shadowsocks 2022 | [Открыть](https://t.me/vpnhab_bot?start=vpn_330) |
 
 ---
 
@@ -404,7 +411,7 @@
 
 ## 📱 Как подключить VPN через Telegram за 1 минуту
 
-1. **Выберите проверенного бота** из [ТОП-5 таблицы](#-топ-5-проверенных-vpn-ботов-выбор-редакции).
+1. **Выберите проверенного бота** из [топ-12](#-топ-12-vpn-ботов).
 2. **Нажмите /start** в боте и выберите бесплатный тест или подписку.
 3. Бот пришлет специальную ссылку-ключ (начинается с `vless://` или `ss://`).
 4. **Установите клиент под вашу систему:**
